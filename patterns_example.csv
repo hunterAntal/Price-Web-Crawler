@@ -1,0 +1,11 @@
+pattern,description,is_regex
+$77,Physician consult price,false
+$87,Legacy consultation price,false
+$120,Virtual IBCLC consult,false
+$150,Office IBCLC consult,false
+$250,Home visit price,false
+$600,Package price,false
+$20,Cancellation/admin fee,false
++HST,Tax mention (plus sign),false
+plus HST,Tax mention (word),false
+\$\d+(?:\.\d{2})?,Any dollar amount,true

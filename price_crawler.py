@@ -1,20 +1,94 @@
 #!/usr/bin/env python3
 """
 Web Crawler for Pricing Audit
-Crawls ontariobreastfeedingclinic.ca to find all pricing text.
+Crawls a website to find text patterns (e.g., pricing).
+
+Usage:
+    python price_crawler.py [url] [--patterns patterns.csv] [--delay 1.0]
+
+Examples:
+    python price_crawler.py
+    python price_crawler.py https://example.com
+    python price_crawler.py https://example.com --patterns search_terms.csv
 """
 
 import re
+import csv
 import time
+import argparse
 import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 from collections import defaultdict
 from datetime import datetime
+from pathlib import Path
+
+
+# Default patterns used when no CSV is provided
+DEFAULT_PATTERNS = [
+    (r'\$77(?:\.00)?', 'Specific price $77'),
+    (r'\$87(?:\.01)?', 'Specific price $87'),
+    (r'\$120(?:\.00)?', 'Specific price $120'),
+    (r'\$150(?:\.00)?', 'Specific price $150'),
+    (r'\$250(?:\.00)?', 'Specific price $250'),
+    (r'\$600(?:\.00)?', 'Specific price $600'),
+    (r'\$20(?:\.00)?(?!\d)', 'Specific price $20'),
+    (r'\$\d+(?:\.\d{2})?', 'Dollar amount'),
+    (r'\+\s*HST', 'HST mention'),
+    (r'plus\s+HST', 'HST mention'),
+]
+
+
+def load_patterns_from_csv(csv_path):
+    r"""
+    Load search patterns from a CSV file.
+
+    Expected CSV format:
+        pattern,description,is_regex
+        $77,Physician consult price,false
+        \$\d+,Any dollar amount,true
+
+    The is_regex column is optional (defaults to false).
+    """
+    patterns = []
+
+    with open(csv_path, 'r', encoding='utf-8') as f:
+        reader = csv.DictReader(f)
+
+        # Validate required columns
+        if 'pattern' not in reader.fieldnames:
+            raise ValueError("CSV must have a 'pattern' column")
+
+        for row in reader:
+            pattern = row['pattern'].strip()
+            description = row.get('description', pattern).strip()
+            is_regex = row.get('is_regex', 'false').strip().lower() in ('true', '1', 'yes')
+
+            if not pattern:
+                continue
+
+            # If not regex, escape special characters for literal matching
+            if not is_regex:
+                regex_pattern = re.escape(pattern)
+            else:
+                regex_pattern = pattern
+
+            # Validate the regex
+            try:
+                re.compile(regex_pattern)
+                patterns.append((regex_pattern, description))
+            except re.error as e:
+                print(f"Warning: Invalid regex pattern '{pattern}': {e}")
+                continue
+
+    if not patterns:
+        raise ValueError("No valid patterns found in CSV file")
+
+    return patterns
 
 
 class PriceCrawler:
-    def __init__(self, base_url, delay=1.0):
+    def __init__(self, base_url, patterns=None, delay=1.0):
         self.base_url = base_url
         self.domain = urlparse(base_url).netloc
         self.delay = delay
@@ -23,22 +97,8 @@ class PriceCrawler:
         self.results = defaultdict(list)  # url -> list of matches
         self.price_counts = defaultdict(int)  # price -> count
 
-        # Patterns to search for
-        self.patterns = [
-            # Specific prices mentioned
-            (r'\$77(?:\.00)?', 'Specific price $77'),
-            (r'\$87(?:\.01)?', 'Specific price $87'),
-            (r'\$120(?:\.00)?', 'Specific price $120'),
-            (r'\$150(?:\.00)?', 'Specific price $150'),
-            (r'\$250(?:\.00)?', 'Specific price $250'),
-            (r'\$600(?:\.00)?', 'Specific price $600'),
-            (r'\$20(?:\.00)?(?!\d)', 'Specific price $20'),
-            # General dollar amounts (catches any $XX or $XXX pattern)
-            (r'\$\d+(?:\.\d{2})?', 'Dollar amount'),
-            # HST mentions
-            (r'\+\s*HST', 'HST mention'),
-            (r'plus\s+HST', 'HST mention'),
-        ]
+        # Use provided patterns or defaults
+        self.patterns = patterns if patterns else DEFAULT_PATTERNS
 
         self.session = requests.Session()
         self.session.headers.update({
@@ -262,17 +322,77 @@ class PriceCrawler:
 
 
 def main():
-    base_url = "https://ontariobreastfeedingclinic.ca"
+    parser = argparse.ArgumentParser(
+        description='Crawl a website to find text patterns (e.g., pricing).',
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
+  python price_crawler.py
+  python price_crawler.py https://example.com
+  python price_crawler.py https://example.com --patterns search_terms.csv
+  python price_crawler.py --patterns prices.csv --delay 2.0
 
-    crawler = PriceCrawler(base_url, delay=1.0)
+CSV Format:
+  pattern,description,is_regex
+  $77,Physician consult,false
+  $[0-9]+,Any dollar amount,true
+        """
+    )
+
+    parser.add_argument(
+        'url',
+        nargs='?',
+        default='https://ontariobreastfeedingclinic.ca',
+        help='URL to crawl (default: ontariobreastfeedingclinic.ca)'
+    )
+    parser.add_argument(
+        '--patterns', '-p',
+        type=str,
+        help='Path to CSV file containing search patterns'
+    )
+    parser.add_argument(
+        '--delay', '-d',
+        type=float,
+        default=1.0,
+        help='Delay between requests in seconds (default: 1.0)'
+    )
+    parser.add_argument(
+        '--output', '-o',
+        type=str,
+        default='price_audit_report.txt',
+        help='Output report filename (default: price_audit_report.txt)'
+    )
+
+    args = parser.parse_args()
+
+    # Load patterns from CSV if provided
+    patterns = None
+    if args.patterns:
+        csv_path = Path(args.patterns)
+        if not csv_path.exists():
+            print(f"Error: CSV file not found: {args.patterns}")
+            return 1
+
+        print(f"Loading patterns from: {args.patterns}")
+        try:
+            patterns = load_patterns_from_csv(csv_path)
+            print(f"Loaded {len(patterns)} pattern(s)")
+        except Exception as e:
+            print(f"Error loading CSV: {e}")
+            return 1
+    else:
+        print("Using default pricing patterns")
+
+    # Run the crawler
+    crawler = PriceCrawler(args.url, patterns=patterns, delay=args.delay)
     page_count = crawler.crawl()
 
     crawler.print_summary()
+    crawler.save_report(args.output, page_count)
+    print(f"\n\nDetailed report saved to: {args.output}")
 
-    report_file = "price_audit_report.txt"
-    crawler.save_report(report_file, page_count)
-    print(f"\n\nDetailed report saved to: {report_file}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    exit(main())
