@@ -4,12 +4,35 @@ Web Crawler for Pricing Audit
 Crawls a website to find text patterns (e.g., pricing).
 
 Usage:
-    python price_crawler.py [url] [--patterns patterns.csv] [--delay 1.0]
+    python price_crawler.py [url] [options]
+
+Arguments:
+    url                     Target URL to crawl (default: ontariobreastfeedingclinic.ca)
+
+Options:
+    --patterns, -p FILE     CSV file containing search patterns
+    --delay, -d SECONDS     Delay between requests in seconds (default: 1.0)
+    --output, -o FILE       Output report filename (default: price_audit_report.txt)
 
 Examples:
     python price_crawler.py
     python price_crawler.py https://example.com
     python price_crawler.py https://example.com --patterns search_terms.csv
+    python price_crawler.py https://example.com -p prices.csv -d 2.0 -o report.txt
+
+CSV Format:
+    The patterns CSV file should have the following columns:
+    - pattern (required): The text or regex pattern to search for
+    - description (optional): Human-readable description of the pattern
+    - is_regex (optional): Set to 'true' if pattern is a regex (default: false)
+
+    Example CSV:
+        pattern,description,is_regex
+        $77,Physician consult price,false
+        $120,Premium service,false
+        \\$\\d+,Any dollar amount,true
+
+    When is_regex is false, special characters are automatically escaped.
 """
 
 import re

@@ -1,27 +1,151 @@
 PRICE AUDIT REPORT
 ============================================================
 
-Date/Time: 2025-12-15 15:04:34
+Date/Time: 2025-12-15 15:19:21
 Target Site: https://ontariobreastfeedingclinic.ca/
 Total Pages Crawled: 42
-Pages with Pricing: 9
-Total Price Mentions: 36
+Pages with Pricing: 42
+Total Price Mentions: 162
 
 ============================================================
 DETAILED FINDINGS BY PAGE
 ============================================================
 
 
+URL: https://ontariobreastfeedingclinic.ca/
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Same and Ne...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Same and Next-Day IBCLC Lactat...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Same and Next-Day IBCLC Lactation Consults: Virtu...
+
+  Price: we're here to help
+  Type: Customer service phrase
+  Context: ...e struggling with latching, pain, or milk supply, we're here to help. Our lactation consultants can provide personali...
+
+  Price: WE'RE HERE TO HELP
+  Type: Customer service phrase
+  Context: ...day - Friday 9am - 5pm Closed Stat Holidays WE'RE HERE TO HELP Pregnant? Breastfeeding? Chestfeeding? Pum...
+
+
+URL: https://ontariobreastfeedingclinic.ca/aibhne-stranks
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Aevni S...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Aevni Stranks B.Sc.H., IBC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Aevni Stranks B.Sc.H., IBCLC, LCCE Aevni's BO...
+
+
+URL: https://ontariobreastfeedingclinic.ca/alexandra-dagostino
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Alexand...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Alexandra D'Agostino RN, I...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Alexandra D'Agostino RN, IBCLC, BScN, BA(Hon)...
+
+
+URL: https://ontariobreastfeedingclinic.ca/amanda-antal
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About A...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About AMANDA ANTAL, BSc IB...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About AMANDA ANTAL, BSc IBCLC - OBC DIRECTOR...
+
+
+URL: https://ontariobreastfeedingclinic.ca/angie-manners
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Angie M...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Angie Manners RN, MScN, IB...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Angie Manners RN, MScN, IBCLC, English/Franco...
+
+
+URL: https://ontariobreastfeedingclinic.ca/anubha-kumar
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Researc...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Research Director Anubha K...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Research Director Anubha Kumar MBBS, DGO, IBC...
+
+
 URL: https://ontariobreastfeedingclinic.ca/ashley-pickett-3
 ------------------------------------------------------------
 
-  Price: $250
-  Type: Home visit price
-  Context: ...sauga West, Oakville, Hamilton or Burlington Home $250+HST Out of town travel fees may apply. Consult t...
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About A...
 
-  Price: +HST
-  Type: Tax mention (plus sign)
-  Context: ...a West, Oakville, Hamilton or Burlington Home $250+HST Out of town travel fees may apply. Consult time...
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About ASHLEY PICKETT IBCLC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About ASHLEY PICKETT IBCLC Hello from Ashley!...
+
+
+URL: https://ontariobreastfeedingclinic.ca/ashley-pickett2
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About A...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About ASHLEY PICKETT IBCLC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About ASHLEY PICKETT IBCLC Hello from Ashley!...
 
 
 URL: https://ontariobreastfeedingclinic.ca/baby-has-arrived
@@ -47,9 +171,69 @@ URL: https://ontariobreastfeedingclinic.ca/baby-has-arrived
   Type: Tax mention (plus sign)
   Context: ...C unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient fund...
 
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Experie...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Experience 60 minute Consu...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Experience 60 minute Consults with the Expert...
+
   Price: $20.00
   Type: Any dollar amount
   Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+
+URL: https://ontariobreastfeedingclinic.ca/bethany-heintz
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About B...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About BETHANY HEINTZ, RPN...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About BETHANY HEINTZ, RPN IBCLC - OBC DIRECTO...
+
+
+URL: https://ontariobreastfeedingclinic.ca/book-now
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Experie...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Experience 60 minute Consu...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Experience 60 minute Consults with the Expert...
+
+
+URL: https://ontariobreastfeedingclinic.ca/contact-us
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Contact...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Contact Us Welcome from t...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Contact Us Welcome from the Admin Team Hell...
 
 
 URL: https://ontariobreastfeedingclinic.ca/faq
@@ -79,6 +263,22 @@ URL: https://ontariobreastfeedingclinic.ca/faq
   Type: Tax mention (plus sign)
   Context: ...on-sufficient funds (NSF) occurrence, a fee of $20+HST will be charged. Without a VALID referral or heal...
 
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Frequen...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Frequently Asked Questions...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Frequently Asked Questions at OBC Can I have...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ence-based breastfeeding support across Ontario. We're here to help! Our IBCLCs have all gone far beyond the basics i...
+
   Price: $20.00
   Type: Any dollar amount
   Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
@@ -87,13 +287,121 @@ URL: https://ontariobreastfeedingclinic.ca/faq
 URL: https://ontariobreastfeedingclinic.ca/hillary-maguire
 ------------------------------------------------------------
 
-  Price: $250
-  Type: Home visit price
-  Context: ...loo, Wellesley, Wilmot and Woolwich township Home $250+HST Out of town travel fees may apply. Consult t...
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About H...
 
-  Price: +HST
-  Type: Tax mention (plus sign)
-  Context: ...Wellesley, Wilmot and Woolwich township Home $250+HST Out of town travel fees may apply. Consult time...
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About HILLARY MAGUIRE, IBC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About HILLARY MAGUIRE, IBCLC Hi there, I'm Hi...
+
+
+URL: https://ontariobreastfeedingclinic.ca/hillary-maguire2
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About H...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About HILLARY MAGUIRE, IBC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About HILLARY MAGUIRE, IBCLC Hi there, I'm Hi...
+
+
+URL: https://ontariobreastfeedingclinic.ca/home-1
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Same and Ne...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Same and Next-Day IBCLC Lactat...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Same and Next-Day IBCLC Lactation Consults: Virtu...
+
+  Price: we're here to help
+  Type: Customer service phrase
+  Context: ...e struggling with latching, pain, or milk supply, we're here to help. Our lactation consultants can provide personali...
+
+  Price: WE'RE HERE TO HELP
+  Type: Customer service phrase
+  Context: ...day - Friday 9am - 5pm Closed Stat Holidays WE'RE HERE TO HELP Pregnant? Breastfeeding? Chestfeeding? Pum...
+
+
+URL: https://ontariobreastfeedingclinic.ca/how-to-request-a-referral
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help You are...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help You are a baby step away f...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help You are a baby step away from booking your OB...
+
+
+URL: https://ontariobreastfeedingclinic.ca/join-our-lc-team
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Are you...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Are you an ibclc Intereste...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Are you an ibclc Interested in Joining the OB...
+
+
+URL: https://ontariobreastfeedingclinic.ca/journal-club
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Interes...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Interested in Breastfeedin...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Interested in Breastfeeding Medicine? Join o...
+
+
+URL: https://ontariobreastfeedingclinic.ca/kristi-prince
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About K...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About KRISTI GRAHAM ND, IB...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About KRISTI GRAHAM ND, IBCLC, PMH-CC Hello f...
 
 
 URL: https://ontariobreastfeedingclinic.ca/lactation-consults
@@ -119,9 +427,121 @@ URL: https://ontariobreastfeedingclinic.ca/lactation-consults
   Type: Tax mention (plus sign)
   Context: ...C unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient fund...
 
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help # E...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help # Experience the Best...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help # Experience the Best Care with OBC IBCLC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ival of your little one(s) can feel overwhelming. We're here to help! Your IBCLC will learn what YOUR feeding goals ar...
+
   Price: $20.00
   Type: Any dollar amount
   Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+
+URL: https://ontariobreastfeedingclinic.ca/laura-kent-davidson
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About L...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About LAURA KENT-DAVIDSON...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About LAURA KENT-DAVIDSON ND, IBCLC Laura's B...
+
+
+URL: https://ontariobreastfeedingclinic.ca/lisa-ugulini
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About L...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About LISA UGULINI RPh, IB...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About LISA UGULINI RPh, IBCLC Hello from Lisa...
+
+
+URL: https://ontariobreastfeedingclinic.ca/m/account
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Account s...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Account sign in Sign in to y...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Account sign in Sign in to your account to acce...
+
+
+URL: https://ontariobreastfeedingclinic.ca/m/create-account
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Create Ac...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Create Account By creating a...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Create Account By creating an account, you may...
+
+
+URL: https://ontariobreastfeedingclinic.ca/m/login
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Account s...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Account sign in Sign in to y...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Account sign in Sign in to your account to acce...
+
+
+URL: https://ontariobreastfeedingclinic.ca/meet-the-team
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Meet TH...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Meet THE ONTARIO BREASTFEE...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Meet THE ONTARIO BREASTFEEDING CLINIC TEAM Me...
 
 
 URL: https://ontariobreastfeedingclinic.ca/melanie-jacobson
@@ -131,21 +551,149 @@ URL: https://ontariobreastfeedingclinic.ca/melanie-jacobson
   Type: Tax mention (plus sign)
   Context: ...M8X, M8Y. Out of area travel fee may apply $1/km+HST Consult time may change based on your location. 6...
 
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About M...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About MELANIE JACOBSON, ND...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About MELANIE JACOBSON, ND IBCLC Hello from M...
+
   Price: $1
   Type: Any dollar amount
   Context: ...M9A, M8X, M8Y. Out of area travel fee may apply $1/km+HST Consult time may change based on your loca...
 
 
+URL: https://ontariobreastfeedingclinic.ca/michael-forrester
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Dr Mich...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Dr Michael Forrester, MD,...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Dr Michael Forrester, MD, PHD, FRCPC, FAAP Ab...
+
+
 URL: https://ontariobreastfeedingclinic.ca/mississauga-west-ibclcs-1
 ------------------------------------------------------------
 
-  Price: $250
-  Type: Home visit price
-  Context: ...VISITS may be available in your Mississauga Home $250+HST Out of town travel fees may apply. Consult t...
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help CHO...
 
-  Price: +HST
-  Type: Tax mention (plus sign)
-  Context: ...ITS may be available in your Mississauga Home $250+HST Out of town travel fees may apply. Consult time...
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help CHOOSE IBCLC CONSULTS...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help CHOOSE IBCLC CONSULTS in MississaugA ⏬ #...
+
+
+URL: https://ontariobreastfeedingclinic.ca/nav-padda
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About N...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About NAV PADDA, RN, IBCLC...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About NAV PADDA, RN, IBCLC, English/Punjabi N...
+
+
+URL: https://ontariobreastfeedingclinic.ca/oakville-ibclcs
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help CHO...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help CHOOSE IBCLC CONSULTS...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help CHOOSE IBCLC CONSULTS in Oakville ⏬ # Wai...
+
+
+URL: https://ontariobreastfeedingclinic.ca/open-a-clinic
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Looking...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Looking to Support Breastf...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Looking to Support Breastfeeding Families at...
+
+
+URL: https://ontariobreastfeedingclinic.ca/ottawa
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Choose...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Choose Ottawa LACTATION Co...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Choose Ottawa LACTATION Consults ⏬ # Baby Has...
+
+
+URL: https://ontariobreastfeedingclinic.ca/our-mission
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Mission...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Mission Ontario Breastfeed...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Mission Ontario Breastfeeding Clinic is an in...
+
+
+URL: https://ontariobreastfeedingclinic.ca/prepare-for-your-consult
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Wha...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help What to Expect & How t...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help What to Expect & How to Prepare for your...
 
 
 URL: https://ontariobreastfeedingclinic.ca/referral-forms
@@ -175,9 +723,37 @@ URL: https://ontariobreastfeedingclinic.ca/referral-forms
   Type: Tax mention (plus sign)
   Context: ...on-sufficient funds (NSF) occurrence, a fee of $20+HST will be charged. Without a VALID referral or heal...
 
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help VALID O...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help VALID OBC REFERRAL REQUIRE...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help VALID OBC REFERRAL REQUIRED FOR OHIP Subsidiz...
+
   Price: $20.00
   Type: Any dollar amount
   Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+
+URL: https://ontariobreastfeedingclinic.ca/shannon-baysarowich
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Shannon...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Shannon Baysarowich, RKIN,...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Shannon Baysarowich, RKIN, OCT, IBCLC Shannon...
 
 
 URL: https://ontariobreastfeedingclinic.ca/students
@@ -187,66 +763,126 @@ URL: https://ontariobreastfeedingclinic.ca/students
   Type: Tax mention (word)
   Context: ...your first day as a Mentee. 2026 Tuition $9300 plus HST Tuition may be payable in instalments, over 12 m...
 
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Becomin...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Becoming an IBCLC with the...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Becoming an IBCLC with the OBC Breastfeeding...
+
   Price: $9300
   Type: Any dollar amount
   Context: ...duling your first day as a Mentee. 2026 Tuition $9300 plus HST Tuition may be payable in instalments,...
+
+
+URL: https://ontariobreastfeedingclinic.ca/susan-howlett
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About S...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help About Susan Howlett MA, IB...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help About Susan Howlett MA, IBCLC Hello from Susa...
+
+
+URL: https://ontariobreastfeedingclinic.ca/team-login
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Account s...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Account sign in Sign in to y...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Account sign in Sign in to your account to acce...
+
+
+URL: https://ontariobreastfeedingclinic.ca/waiting-for-baby
+------------------------------------------------------------
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...Breastfeeding Clinic Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Waiting...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...c Ontario Breastfeeding Clinic We're here to help We're here to help We're here to help Waiting for Baby : ) Let's...
+
+  Price: We're here to help
+  Type: Customer service phrase
+  Context: ...ding Clinic We're here to help We're here to help We're here to help Waiting for Baby : ) Let's get your OBC Prena...
 
 
 ============================================================
 PRICE FREQUENCY SUMMARY
 ============================================================
 
-  +HST: 14 occurrence(s)
+  WE'RE HERE TO HELP: 132 occurrence(s)
   $20: 12 occurrence(s)
+  +HST: 11 occurrence(s)
   $20.00: 4 occurrence(s)
-  $250: 3 occurrence(s)
+  $1: 1 occurrence(s)
   PLUS HST: 1 occurrence(s)
   $9300: 1 occurrence(s)
-  $1: 1 occurrence(s)
 
 ============================================================
 ALL PAGES CRAWLED
 ============================================================
 
-  https://ontariobreastfeedingclinic.ca/ 
-  https://ontariobreastfeedingclinic.ca/aibhne-stranks 
-  https://ontariobreastfeedingclinic.ca/alexandra-dagostino 
-  https://ontariobreastfeedingclinic.ca/amanda-antal 
-  https://ontariobreastfeedingclinic.ca/angie-manners 
-  https://ontariobreastfeedingclinic.ca/anubha-kumar 
+  https://ontariobreastfeedingclinic.ca/ * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/aibhne-stranks * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/alexandra-dagostino * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/amanda-antal * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/angie-manners * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/anubha-kumar * HAS PRICES
   https://ontariobreastfeedingclinic.ca/ashley-pickett-3 * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/ashley-pickett2 
+  https://ontariobreastfeedingclinic.ca/ashley-pickett2 * HAS PRICES
   https://ontariobreastfeedingclinic.ca/baby-has-arrived * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/bethany-heintz 
-  https://ontariobreastfeedingclinic.ca/book-now 
-  https://ontariobreastfeedingclinic.ca/contact-us 
+  https://ontariobreastfeedingclinic.ca/bethany-heintz * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/book-now * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/contact-us * HAS PRICES
   https://ontariobreastfeedingclinic.ca/faq * HAS PRICES
   https://ontariobreastfeedingclinic.ca/hillary-maguire * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/hillary-maguire2 
-  https://ontariobreastfeedingclinic.ca/home-1 
-  https://ontariobreastfeedingclinic.ca/how-to-request-a-referral 
-  https://ontariobreastfeedingclinic.ca/join-our-lc-team 
-  https://ontariobreastfeedingclinic.ca/journal-club 
-  https://ontariobreastfeedingclinic.ca/kristi-prince 
+  https://ontariobreastfeedingclinic.ca/hillary-maguire2 * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/home-1 * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/how-to-request-a-referral * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/join-our-lc-team * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/journal-club * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/kristi-prince * HAS PRICES
   https://ontariobreastfeedingclinic.ca/lactation-consults * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/laura-kent-davidson 
-  https://ontariobreastfeedingclinic.ca/lisa-ugulini 
-  https://ontariobreastfeedingclinic.ca/m/account 
-  https://ontariobreastfeedingclinic.ca/m/create-account 
-  https://ontariobreastfeedingclinic.ca/m/login 
-  https://ontariobreastfeedingclinic.ca/meet-the-team 
+  https://ontariobreastfeedingclinic.ca/laura-kent-davidson * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/lisa-ugulini * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/m/account * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/m/create-account * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/m/login * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/meet-the-team * HAS PRICES
   https://ontariobreastfeedingclinic.ca/melanie-jacobson * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/michael-forrester 
+  https://ontariobreastfeedingclinic.ca/michael-forrester * HAS PRICES
   https://ontariobreastfeedingclinic.ca/mississauga-west-ibclcs-1 * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/nav-padda 
-  https://ontariobreastfeedingclinic.ca/oakville-ibclcs 
-  https://ontariobreastfeedingclinic.ca/open-a-clinic 
-  https://ontariobreastfeedingclinic.ca/ottawa 
-  https://ontariobreastfeedingclinic.ca/our-mission 
-  https://ontariobreastfeedingclinic.ca/prepare-for-your-consult 
+  https://ontariobreastfeedingclinic.ca/nav-padda * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/oakville-ibclcs * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/open-a-clinic * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/ottawa * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/our-mission * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/prepare-for-your-consult * HAS PRICES
   https://ontariobreastfeedingclinic.ca/referral-forms * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/shannon-baysarowich 
+  https://ontariobreastfeedingclinic.ca/shannon-baysarowich * HAS PRICES
   https://ontariobreastfeedingclinic.ca/students * HAS PRICES
-  https://ontariobreastfeedingclinic.ca/susan-howlett 
-  https://ontariobreastfeedingclinic.ca/team-login 
-  https://ontariobreastfeedingclinic.ca/waiting-for-baby 
+  https://ontariobreastfeedingclinic.ca/susan-howlett * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/team-login * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/waiting-for-baby * HAS PRICES
