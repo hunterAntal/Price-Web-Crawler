@@ -1,0 +1,275 @@
+PRICE AUDIT REPORT
+============================================================
+
+Date/Time: 2025-12-15 14:40:10
+Target Site: https://ontariobreastfeedingclinic.ca
+Total Pages Crawled: 42
+Pages with Pricing: 10
+Total Price Mentions: 40
+
+============================================================
+DETAILED FINDINGS BY PAGE
+============================================================
+
+
+URL: https://ontariobreastfeedingclinic.ca/ashley-pickett-3
+------------------------------------------------------------
+
+  Price: $250
+  Type: Specific price $250
+  Context: ...sauga West, Oakville, Hamilton or Burlington Home $250+HST Out of town travel fees may apply. Consult t...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...a West, Oakville, Hamilton or Burlington Home $250+HST Out of town travel fees may apply. Consult time...
+
+
+URL: https://ontariobreastfeedingclinic.ca/baby-has-arrived
+------------------------------------------------------------
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...including weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments...
+
+  Price: $20.00
+  Type: Specific price $20
+  Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...a non-sufficient funds (NSF) occurrence, a fee of $20 plus applicable HST will be charged per occurrenc...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...cluding weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments wit...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...C unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient fund...
+
+
+URL: https://ontariobreastfeedingclinic.ca/faq
+------------------------------------------------------------
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...including weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments...
+
+  Price: $20.00
+  Type: Specific price $20
+  Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...a non-sufficient funds (NSF) occurrence, a fee of $20+HST will be charged. Without a VALID referral or...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...cluding weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments wit...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...C unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient fund...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...on-sufficient funds (NSF) occurrence, a fee of $20+HST will be charged. Without a VALID referral or heal...
+
+
+URL: https://ontariobreastfeedingclinic.ca/hillary-maguire
+------------------------------------------------------------
+
+  Price: $250
+  Type: Specific price $250
+  Context: ...loo, Wellesley, Wilmot and Woolwich township Home $250+HST Out of town travel fees may apply. Consult t...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...Wellesley, Wilmot and Woolwich township Home $250+HST Out of town travel fees may apply. Consult time...
+
+
+URL: https://ontariobreastfeedingclinic.ca/lactation-consults
+------------------------------------------------------------
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...including weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments...
+
+  Price: $20.00
+  Type: Specific price $20
+  Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...a non-sufficient funds (NSF) occurrence, a fee of $20 plus applicable HST will be charged. Pregnant...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...cluding weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments wit...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...C unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient fund...
+
+
+URL: https://ontariobreastfeedingclinic.ca/lisa-ugulini
+------------------------------------------------------------
+
+  Price: $77
+  Type: Specific price $77
+  Context: ...Physician Specializing in Breastfeeding Medicine $77+HST with Valid Referral Book Now with LISA Self-R...
+
+  Price: $120
+  Type: Specific price $120
+  Context: ...l Subsidized Rate Virtual 60 minute IBCLC Consult $120+HST Book Now with LISA CHOOSE IN-PERSON IBCLC...
+
+  Price: $150
+  Type: Specific price $150
+  Context: ...ce Subsidized Rate Office 60 minute IBCLC Consult $150+HST Book Now with LISA CHOOSE Home Visit IBCL...
+
+  Price: $250
+  Type: Specific price $250
+  Context: ...SITS may be available in your NIAGARA REGION Home $250+HST Out of town travel fees may apply. Consult t...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...sician Specializing in Breastfeeding Medicine $77+HST with Valid Referral Book Now with LISA Self-Refer...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...bsidized Rate Virtual 60 minute IBCLC Consult $120+HST Book Now with LISA CHOOSE IN-PERSON IBCLC CON...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...ubsidized Rate Office 60 minute IBCLC Consult $150+HST Book Now with LISA CHOOSE Home Visit IBCLC CO...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...may be available in your NIAGARA REGION Home $250+HST Out of town travel fees may apply. Consult time...
+
+
+URL: https://ontariobreastfeedingclinic.ca/melanie-jacobson
+------------------------------------------------------------
+
+  Price: $1
+  Type: Dollar amount
+  Context: ...M9A, M8X, M8Y. Out of area travel fee may apply $1/km+HST Consult time may change based on your loca...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...M8X, M8Y. Out of area travel fee may apply $1/km+HST Consult time may change based on your location. 6...
+
+
+URL: https://ontariobreastfeedingclinic.ca/mississauga-west-ibclcs-1
+------------------------------------------------------------
+
+  Price: $250
+  Type: Specific price $250
+  Context: ...VISITS may be available in your Mississauga Home $250+HST Out of town travel fees may apply. Consult t...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...ITS may be available in your Mississauga Home $250+HST Out of town travel fees may apply. Consult time...
+
+
+URL: https://ontariobreastfeedingclinic.ca/referral-forms
+------------------------------------------------------------
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...including weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments...
+
+  Price: $20.00
+  Type: Specific price $20
+  Context: ...n or LC unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient...
+
+  Price: $20
+  Type: Specific price $20
+  Context: ...a non-sufficient funds (NSF) occurrence, a fee of $20+HST will be charged. Without a VALID referral or...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...cluding weekends or holidays) are subject to a $20+HST cancellation fee. Rescheduling appointments wit...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...C unavailability. Refunds are subject to a $20.00+HST admin fee. In the event of a non-sufficient fund...
+
+  Price: +HST
+  Type: HST mention
+  Context: ...on-sufficient funds (NSF) occurrence, a fee of $20+HST will be charged. Without a VALID referral or heal...
+
+
+URL: https://ontariobreastfeedingclinic.ca/students
+------------------------------------------------------------
+
+  Price: $9300
+  Type: Dollar amount
+  Context: ...duling your first day as a Mentee. 2026 Tuition $9300 plus HST Tuition may be payable in instalments,...
+
+  Price: plus HST
+  Type: HST mention
+  Context: ...your first day as a Mentee. 2026 Tuition $9300 plus HST Tuition may be payable in instalments, over 12 m...
+
+
+============================================================
+PRICE FREQUENCY SUMMARY
+============================================================
+
+  +HST: 18 occurrence(s)
+  $20: 8 occurrence(s)
+  $20.00: 4 occurrence(s)
+  $250: 4 occurrence(s)
+  $9300: 1 occurrence(s)
+  PLUS HST: 1 occurrence(s)
+  $1: 1 occurrence(s)
+  $77: 1 occurrence(s)
+  $120: 1 occurrence(s)
+  $150: 1 occurrence(s)
+
+============================================================
+ALL PAGES CRAWLED
+============================================================
+
+  https://ontariobreastfeedingclinic.ca 
+  https://ontariobreastfeedingclinic.ca/aibhne-stranks 
+  https://ontariobreastfeedingclinic.ca/alexandra-dagostino 
+  https://ontariobreastfeedingclinic.ca/amanda-antal 
+  https://ontariobreastfeedingclinic.ca/angie-manners 
+  https://ontariobreastfeedingclinic.ca/anubha-kumar 
+  https://ontariobreastfeedingclinic.ca/ashley-pickett-3 * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/ashley-pickett2 
+  https://ontariobreastfeedingclinic.ca/baby-has-arrived * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/bethany-heintz 
+  https://ontariobreastfeedingclinic.ca/book-now 
+  https://ontariobreastfeedingclinic.ca/contact-us 
+  https://ontariobreastfeedingclinic.ca/faq * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/hillary-maguire * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/hillary-maguire2 
+  https://ontariobreastfeedingclinic.ca/home-1 
+  https://ontariobreastfeedingclinic.ca/how-to-request-a-referral 
+  https://ontariobreastfeedingclinic.ca/join-our-lc-team 
+  https://ontariobreastfeedingclinic.ca/journal-club 
+  https://ontariobreastfeedingclinic.ca/kristi-prince 
+  https://ontariobreastfeedingclinic.ca/lactation-consults * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/laura-kent-davidson 
+  https://ontariobreastfeedingclinic.ca/lisa-ugulini * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/m/account 
+  https://ontariobreastfeedingclinic.ca/m/create-account 
+  https://ontariobreastfeedingclinic.ca/m/login 
+  https://ontariobreastfeedingclinic.ca/meet-the-team 
+  https://ontariobreastfeedingclinic.ca/melanie-jacobson * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/michael-forrester 
+  https://ontariobreastfeedingclinic.ca/mississauga-west-ibclcs-1 * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/nav-padda 
+  https://ontariobreastfeedingclinic.ca/oakville-ibclcs 
+  https://ontariobreastfeedingclinic.ca/open-a-clinic 
+  https://ontariobreastfeedingclinic.ca/ottawa 
+  https://ontariobreastfeedingclinic.ca/our-mission 
+  https://ontariobreastfeedingclinic.ca/prepare-for-your-consult 
+  https://ontariobreastfeedingclinic.ca/referral-forms * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/shannon-baysarowich 
+  https://ontariobreastfeedingclinic.ca/students * HAS PRICES
+  https://ontariobreastfeedingclinic.ca/susan-howlett 
+  https://ontariobreastfeedingclinic.ca/team-login 
+  https://ontariobreastfeedingclinic.ca/waiting-for-baby 
